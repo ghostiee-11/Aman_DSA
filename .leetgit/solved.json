@@ -99,6 +99,40 @@
     "statement_md": "A phrase is a **palindrome** if, after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters, it reads the same forward and backward. Alphanumeric characters include letters and numbers.\n\n\n\nGiven a string `s`, return `true`*if it is a **palindrome**, or*`false`*otherwise*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"A man, a plan, a canal: Panama\"\nOutput: true\nExplanation: \"amanaplanacanalpanama\" is a palindrome.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"race a car\"\nOutput: false\nExplanation: \"raceacar\" is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \" \"\nOutput: true\nExplanation: s is an empty string \"\" after removing non-alphanumeric characters.\nSince an empty string reads the same forward and backward, it is a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2 * 105`\n - `s` consists only of printable ASCII characters.",
     "title": "Valid Palindrome"
   },
+  "14-longest-common-prefix": {
+    "difficulty": "Easy",
+    "folder": "14-longest-common-prefix",
+    "frontend_id": "14",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "14",
+      "slug": "longest-common-prefix",
+      "tags": [
+        "Array",
+        "String",
+        "Trie"
+      ],
+      "title": "Longest Common Prefix",
+      "url": "https://leetcode.com/problems/longest-common-prefix/"
+    },
+    "slug": "longest-common-prefix",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "19.3 MB",
+        "memory_pct": 32.989799999999995,
+        "runtime": "0 ms",
+        "runtime_pct": 100,
+        "solved_at": "2026-10-13",
+        "submitted": "2026-10-13 14:01 UTC"
+      }
+    },
+    "solved_at": "2026-10-13",
+    "statement_md": "Write a function to find the longest common prefix string amongst an array of strings.\n\n\n\nIf there is no common prefix, return an empty string `\"\"`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: strs = [\"flower\",\"flow\",\"flight\"]\nOutput: \"fl\"\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: strs = [\"dog\",\"racecar\",\"car\"]\nOutput: \"\"\nExplanation: There is no common prefix among the input strings.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= strs.length <= 200`\n - `0 <= strs[i].length <= 200`\n - `strs[i]` consists of only lowercase English letters if it is non-empty.",
+    "title": "Longest Common Prefix"
+  },
   "1464-maximum-product-of-two-elements-in-an-array": {
     "difficulty": "Easy",
     "folder": "1464-maximum-product-of-two-elements-in-an-array",
@@ -1031,38 +1065,36 @@
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
   },
-  "14-longest-common-prefix": {
-    "folder": "14-longest-common-prefix",
+  "2124-check-if-all-as-appears-before-all-bs": {
+    "folder": "2124-check-if-all-as-appears-before-all-bs",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "0 ms",
-        "runtime_pct": 100,
-        "memory": "19.3 MB",
-        "memory_pct": 32.989799999999995,
-        "solved_at": "2026-10-13",
-        "submitted": "2026-10-13 14:01 UTC"
+        "runtime": "1 ms",
+        "runtime_pct": 12.966999999999999,
+        "memory": "19.1 MB",
+        "memory_pct": 64.8351,
+        "solved_at": "2026-11-22",
+        "submitted": "2026-11-22 06:44 UTC"
       }
     },
     "meta": {
-      "frontend_id": "14",
-      "title": "Longest Common Prefix",
-      "slug": "longest-common-prefix",
+      "frontend_id": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
       "difficulty": "Easy",
       "tags": [
-        "Array",
-        "String",
-        "Trie"
+        "String"
       ],
-      "url": "https://leetcode.com/problems/longest-common-prefix/"
+      "url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/"
     },
-    "statement_md": "Write a function to find the longest common prefix string amongst an array of strings.\n\n\n\nIf there is no common prefix, return an empty string `\"\"`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: strs = [\"flower\",\"flow\",\"flight\"]\nOutput: \"fl\"\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: strs = [\"dog\",\"racecar\",\"car\"]\nOutput: \"\"\nExplanation: There is no common prefix among the input strings.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= strs.length <= 200`\n - `0 <= strs[i].length <= 200`\n - `strs[i]` consists of only lowercase English letters if it is non-empty.",
-    "frontend_id": "14",
-    "title": "Longest Common Prefix",
-    "slug": "longest-common-prefix",
+    "statement_md": "Given a string `s` consisting of **only** the characters `'a'` and `'b'`, return `true` *if **every***`'a'` *appears before **every***`'b'`*in the string*. Otherwise, return `false`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"aaabbb\"\nOutput: true\nExplanation:\nThe 'a's are at indices 0, 1, and 2, while the 'b's are at indices 3, 4, and 5.\nHence, every 'a' appears before every 'b' and we return true.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"abab\"\nOutput: false\nExplanation:\nThere is an 'a' at index 2 and a 'b' at index 1.\nHence, not every 'a' appears before every 'b' and we return false.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"bbb\"\nOutput: true\nExplanation:\nThere are no 'a's, hence, every 'a' appears before every 'b' and we return true.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 100`\n - `s[i]` is either `'a'` or `'b'`.",
+    "frontend_id": "2124",
+    "title": "Check if All A's Appears Before All B's",
+    "slug": "check-if-all-as-appears-before-all-bs",
     "difficulty": "Easy",
     "lang_display": "Python3",
-    "solved_at": "2026-10-13"
+    "solved_at": "2026-11-22"
   }
 }

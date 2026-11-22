@@ -2,7 +2,7 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 32** (Easy: 20, Medium: 8, Hard: 4)
+**Solved: 33** (Easy: 21, Medium: 8, Hard: 4)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 | 1480 | [Running Sum of 1d Array](1480-running-sum-of-1d-array/) | Easy | Python3 |
 | 1903 | [Largest Odd Number in String](1903-largest-odd-number-in-string/) | Easy | Python3 |
 | 1979 | [Find Greatest Common Divisor of Array](1979-find-greatest-common-divisor-of-array/) | Easy | Python3 |
+| 2124 | [Check if All A's Appears Before All B's](2124-check-if-all-as-appears-before-all-bs/) | Easy | Python3 |
 | 2144 | [Minimum Cost of Buying Candies With Discount](2144-minimum-cost-of-buying-candies-with-discount/) | Easy | Python3 |
 | 2265 | [Count Nodes Equal to Average of Subtree](2265-count-nodes-equal-to-average-of-subtree/) | Medium | Python3 |
 | 2520 | [Count the Digits That Divide a Number](2520-count-the-digits-that-divide-a-number/) | Easy | Python3 |
