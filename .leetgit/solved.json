@@ -268,6 +268,38 @@
     "statement_md": "Given an integer array `nums`, return*****the **greatest common divisor** of the smallest number and largest number in*`nums`.\n\n\n\nThe **greatest common divisor** of two numbers is the largest positive integer that evenly divides both numbers.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [2,5,6,9,10]\nOutput: 2\nExplanation:\nThe smallest number in nums is 2.\nThe largest number in nums is 10.\nThe greatest common divisor of 2 and 10 is 2.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [7,5,6,8,3]\nOutput: 1\nExplanation:\nThe smallest number in nums is 3.\nThe largest number in nums is 8.\nThe greatest common divisor of 3 and 8 is 1.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: nums = [3,3]\nOutput: 3\nExplanation:\nThe smallest number in nums is 3.\nThe largest number in nums is 3.\nThe greatest common divisor of 3 and 3 is 3.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `2 <= nums.length <= 1000`\n - `1 <= nums[i] <= 1000`",
     "title": "Find Greatest Common Divisor of Array"
   },
+  "2124-check-if-all-as-appears-before-all-bs": {
+    "difficulty": "Easy",
+    "folder": "2124-check-if-all-as-appears-before-all-bs",
+    "frontend_id": "2124",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "2124",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "tags": [
+        "String"
+      ],
+      "title": "Check if All A's Appears Before All B's",
+      "url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/"
+    },
+    "slug": "check-if-all-as-appears-before-all-bs",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "19.1 MB",
+        "memory_pct": 64.8351,
+        "runtime": "1 ms",
+        "runtime_pct": 12.966999999999999,
+        "solved_at": "2026-11-22",
+        "submitted": "2026-11-22 06:44 UTC"
+      }
+    },
+    "solved_at": "2026-11-22",
+    "statement_md": "Given a string `s` consisting of **only** the characters `'a'` and `'b'`, return `true` *if **every***`'a'` *appears before **every***`'b'`*in the string*. Otherwise, return `false`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"aaabbb\"\nOutput: true\nExplanation:\nThe 'a's are at indices 0, 1, and 2, while the 'b's are at indices 3, 4, and 5.\nHence, every 'a' appears before every 'b' and we return true.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"abab\"\nOutput: false\nExplanation:\nThere is an 'a' at index 2 and a 'b' at index 1.\nHence, not every 'a' appears before every 'b' and we return false.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"bbb\"\nOutput: true\nExplanation:\nThere are no 'a's, hence, every 'a' appears before every 'b' and we return true.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 100`\n - `s[i]` is either `'a'` or `'b'`.",
+    "title": "Check if All A's Appears Before All B's"
+  },
   "2144-minimum-cost-of-buying-candies-with-discount": {
     "difficulty": "Easy",
     "folder": "2144-minimum-cost-of-buying-candies-with-discount",
@@ -1065,34 +1097,32 @@
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
   },
-  "2124-check-if-all-as-appears-before-all-bs": {
-    "folder": "2124-check-if-all-as-appears-before-all-bs",
+  "4120-count-dominant-elements": {
+    "folder": "4120-count-dominant-elements",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "1 ms",
-        "runtime_pct": 12.966999999999999,
-        "memory": "19.1 MB",
-        "memory_pct": 64.8351,
+        "runtime": "8 ms",
+        "runtime_pct": 6.974900000000002,
+        "memory": "19.2 MB",
+        "memory_pct": 59.653099999999995,
         "solved_at": "2026-11-22",
-        "submitted": "2026-11-22 06:44 UTC"
+        "submitted": "2026-11-22 07:03 UTC"
       }
     },
     "meta": {
-      "frontend_id": "2124",
-      "title": "Check if All A's Appears Before All B's",
-      "slug": "check-if-all-as-appears-before-all-bs",
+      "frontend_id": "4120",
+      "title": "Count Dominant Elements",
+      "slug": "count-dominant-elements",
       "difficulty": "Easy",
-      "tags": [
-        "String"
-      ],
-      "url": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/"
+      "tags": [],
+      "url": "https://leetcode.com/problems/count-dominant-elements/"
     },
-    "statement_md": "Given a string `s` consisting of **only** the characters `'a'` and `'b'`, return `true` *if **every***`'a'` *appears before **every***`'b'`*in the string*. Otherwise, return `false`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"aaabbb\"\nOutput: true\nExplanation:\nThe 'a's are at indices 0, 1, and 2, while the 'b's are at indices 3, 4, and 5.\nHence, every 'a' appears before every 'b' and we return true.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"abab\"\nOutput: false\nExplanation:\nThere is an 'a' at index 2 and a 'b' at index 1.\nHence, not every 'a' appears before every 'b' and we return false.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"bbb\"\nOutput: true\nExplanation:\nThere are no 'a's, hence, every 'a' appears before every 'b' and we return true.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 100`\n - `s[i]` is either `'a'` or `'b'`.",
-    "frontend_id": "2124",
-    "title": "Check if All A's Appears Before All B's",
-    "slug": "check-if-all-as-appears-before-all-bs",
+    "statement_md": "You are given an integer array `nums`.\n\n\n\nAn element in `nums` is called **dominant** if it is **greater than or equal to** the average of its immediate neighbors.\n\n\n\nThe immediate neighbors of `nums[i]` are `nums[i - 1]` and `nums[i + 1]`, when those indices exist.\n\n\n\nA single element with no neighbors is considered **dominant**.\n\n\n\nReturn the number of **dominant** elements in `nums`.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** nums = [1,10,2]\n\n\n\n**Output:** 1\n\n\n\n**Explanation:**\n\n\n - For `nums[0] = 1`, its only neighbor is 10. Since `1 < 10`, it is not dominant.\n - For `nums[1] = 10`, its neighbors are 1 and 2. Their average is `(1 + 2) / 2 = 1.5`. Since `10 > 1.5`, it is dominant.\n - For `nums[2] = 2`, its only neighbor is 10. Since `2 < 10`, it is not dominant.\n\n\n\nTherefore, the answer is 1.\n\n\n\n**Example 2:**\n\n\n\n**Input:** nums = [6,4,2]\n\n\n\n**Output:** 2\n\n\n\n**Explanation:**\n\n\n - For `nums[0] = 6`, its only neighbor is 4. Since `6 > 4`, it is dominant.\n - For `nums[1] = 4`, its neighbors are 6 and 2. Their average is `(6 + 2) / 2 = 4`. Since `4 = 4`, it is dominant.\n - For `nums[2] = 2`, its only neighbor is 4. Since `2 < 4`, it is not dominant.\n\n\n\nTherefore, the answer is 2.\n\n\n\n**Example 3:**\n\n\n\n**Input:** nums = [7]\n\n\n\n**Output:** 1\n\n\n\n**Explanation:**\n\n\n - For `nums[0] = 7`, it has no neighbors, so it is dominant.\n\n\n\nTherefore, the answer is 1.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 100`\n - `1 <= nums[i] <= 100`",
+    "frontend_id": "4120",
+    "title": "Count Dominant Elements",
+    "slug": "count-dominant-elements",
     "difficulty": "Easy",
     "lang_display": "Python3",
     "solved_at": "2026-11-22"

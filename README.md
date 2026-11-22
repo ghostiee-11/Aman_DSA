@@ -2,7 +2,7 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 33** (Easy: 21, Medium: 8, Hard: 4)
+**Solved: 34** (Easy: 22, Medium: 8, Hard: 4)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
@@ -39,3 +39,4 @@ Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 | 4001 | [Aggregate Two Time Series](4001-aggregate-two-time-series/) | Medium | Python3 |
 | 4002 | [Count Valid Sequences](4002-count-valid-sequences/) | Medium | Python3 |
 | 4003 | [Minimum Cost Path with Alternating Directions III](4003-minimum-cost-path-with-alternating-directions-iii/) | Hard | Python3 |
+| 4120 | [Count Dominant Elements](4120-count-dominant-elements/) | Easy | Python3 |
