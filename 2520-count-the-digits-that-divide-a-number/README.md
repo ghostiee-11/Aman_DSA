@@ -65,8 +65,8 @@ Explanation: 1248 is divisible by all of its digits, hence the answer is 4.
 ### Python3
 
 - **Runtime:** 0 ms (beats 100.00%)
-- **Memory:** 19.2 MB (beats 60.21%)
-- **Submitted:** 2026-10-10 21:28 UTC
+- **Memory:** 19.2 MB (beats 58.38%)
+- **Submitted:** 2026-12-11 16:12 UTC
 
 See [solution.py](solution.py).
 

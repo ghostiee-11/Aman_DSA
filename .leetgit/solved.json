@@ -374,29 +374,29 @@
     "frontend_id": "2520",
     "lang_display": "Python3",
     "meta": {
-      "difficulty": "Easy",
       "frontend_id": "2520",
+      "title": "Count the Digits That Divide a Number",
       "slug": "count-the-digits-that-divide-a-number",
+      "difficulty": "Easy",
       "tags": [
         "Math"
       ],
-      "title": "Count the Digits That Divide a Number",
       "url": "https://leetcode.com/problems/count-the-digits-that-divide-a-number/"
     },
     "slug": "count-the-digits-that-divide-a-number",
     "solutions": {
       "py": {
-        "file": "solution.py",
         "lang_display": "Python3",
-        "memory": "19.2 MB",
-        "memory_pct": 60.20519999999999,
+        "file": "solution.py",
         "runtime": "0 ms",
         "runtime_pct": 100,
-        "solved_at": "2026-10-10",
-        "submitted": "2026-10-10 21:28 UTC"
+        "memory": "19.2 MB",
+        "memory_pct": 58.3819,
+        "solved_at": "2026-12-11",
+        "submitted": "2026-12-11 16:12 UTC"
       }
     },
-    "solved_at": "2026-10-10",
+    "solved_at": "2026-12-11",
     "statement_md": "Given an integer `num`, return *the number of digits in `num` that divide*`num`.\n\n\n\nAn integer `val` divides `nums` if `nums % val == 0`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: num = 7\nOutput: 1\nExplanation: 7 divides itself, hence the answer is 1.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: num = 121\nOutput: 2\nExplanation: 121 is divisible by 1, but not 2. Since 1 occurs twice as a digit, we return 2.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: num = 1248\nOutput: 4\nExplanation: 1248 is divisible by all of its digits, hence the answer is 4.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= num <= 109`\n - `num` does not contain `0` as one of its digits.",
     "title": "Count the Digits That Divide a Number"
   },
@@ -433,6 +433,39 @@
     "solved_at": "2026-10-12",
     "statement_md": "You are given an array `nums` consisting of **positive** integers.\n\n\n\nReturn *the **total frequencies** of elements in***`nums` *such that those elements all have the **maximum** frequency*.\n\n\n\nThe **frequency** of an element is the number of occurrences of that element in the array.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [1,2,2,3,1,4]\nOutput: 4\nExplanation: The elements 1 and 2 have a frequency of 2 which is the maximum frequency in the array.\nSo the number of elements in the array with maximum frequency is 4.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [1,2,3,4,5]\nOutput: 5\nExplanation: All elements of the array have a frequency of 1 which is the maximum.\nSo the number of elements in the array with maximum frequency is 5.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 100`\n - `1 <= nums[i] <= 100`",
     "title": "Count Elements With Maximum Frequency"
+  },
+  "3360-stone-removal-game": {
+    "difficulty": "Easy",
+    "folder": "3360-stone-removal-game",
+    "frontend_id": "3360",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "3360",
+      "slug": "stone-removal-game",
+      "tags": [
+        "Math",
+        "Simulation"
+      ],
+      "title": "Stone Removal Game",
+      "url": "https://leetcode.com/problems/stone-removal-game/"
+    },
+    "slug": "stone-removal-game",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "19.3 MB",
+        "memory_pct": 25.961599999999997,
+        "runtime": "0 ms",
+        "runtime_pct": 100,
+        "solved_at": "2026-11-26",
+        "submitted": "2026-11-26 11:16 UTC"
+      }
+    },
+    "solved_at": "2026-11-26",
+    "statement_md": "Alice and Bob are playing a game where they take turns removing stones from a pile, with *Alice going first*.\n\n\n - Alice starts by removing **exactly** 10 stones on her first turn.\n - For each subsequent turn, each player removes **exactly** 1 fewer****stone****than the previous opponent.\n\n\n\nThe player who cannot make a move loses the game.\n\n\n\nGiven a positive integer `n`, return `true` if Alice wins the game and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** n = 12\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n - Alice removes 10 stones on her first turn, leaving 2 stones for Bob.\n - Bob cannot remove 9 stones, so Alice wins.\n\n\n\n**Example 2:**\n\n\n\n**Input:** n = 1\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n - Alice cannot remove 10 stones, so Alice loses.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= n <= 50`",
+    "title": "Stone Removal Game"
   },
   "3414-maximum-score-of-non-overlapping-intervals": {
     "difficulty": "Hard",
@@ -1126,38 +1159,5 @@
     "solved_at": "2026-09-08",
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
-  },
-  "3360-stone-removal-game": {
-    "folder": "3360-stone-removal-game",
-    "solutions": {
-      "py": {
-        "lang_display": "Python3",
-        "file": "solution.py",
-        "runtime": "0 ms",
-        "runtime_pct": 100,
-        "memory": "19.3 MB",
-        "memory_pct": 25.961599999999997,
-        "solved_at": "2026-11-26",
-        "submitted": "2026-11-26 11:16 UTC"
-      }
-    },
-    "meta": {
-      "frontend_id": "3360",
-      "title": "Stone Removal Game",
-      "slug": "stone-removal-game",
-      "difficulty": "Easy",
-      "tags": [
-        "Math",
-        "Simulation"
-      ],
-      "url": "https://leetcode.com/problems/stone-removal-game/"
-    },
-    "statement_md": "Alice and Bob are playing a game where they take turns removing stones from a pile, with *Alice going first*.\n\n\n - Alice starts by removing **exactly** 10 stones on her first turn.\n - For each subsequent turn, each player removes **exactly** 1 fewer****stone****than the previous opponent.\n\n\n\nThe player who cannot make a move loses the game.\n\n\n\nGiven a positive integer `n`, return `true` if Alice wins the game and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** n = 12\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n - Alice removes 10 stones on her first turn, leaving 2 stones for Bob.\n - Bob cannot remove 9 stones, so Alice wins.\n\n\n\n**Example 2:**\n\n\n\n**Input:** n = 1\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n - Alice cannot remove 10 stones, so Alice loses.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= n <= 50`",
-    "frontend_id": "3360",
-    "title": "Stone Removal Game",
-    "slug": "stone-removal-game",
-    "difficulty": "Easy",
-    "lang_display": "Python3",
-    "solved_at": "2026-11-26"
   }
 }
