@@ -374,24 +374,24 @@
     "frontend_id": "2520",
     "lang_display": "Python3",
     "meta": {
-      "frontend_id": "2520",
-      "title": "Count the Digits That Divide a Number",
-      "slug": "count-the-digits-that-divide-a-number",
       "difficulty": "Easy",
+      "frontend_id": "2520",
+      "slug": "count-the-digits-that-divide-a-number",
       "tags": [
         "Math"
       ],
+      "title": "Count the Digits That Divide a Number",
       "url": "https://leetcode.com/problems/count-the-digits-that-divide-a-number/"
     },
     "slug": "count-the-digits-that-divide-a-number",
     "solutions": {
       "py": {
-        "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "0 ms",
-        "runtime_pct": 100,
+        "lang_display": "Python3",
         "memory": "19.2 MB",
         "memory_pct": 58.3819,
+        "runtime": "0 ms",
+        "runtime_pct": 100,
         "solved_at": "2026-12-11",
         "submitted": "2026-12-11 16:12 UTC"
       }
@@ -1068,29 +1068,29 @@
     "frontend_id": "7",
     "lang_display": "Python3",
     "meta": {
-      "difficulty": "Medium",
       "frontend_id": "7",
+      "title": "Reverse Integer",
       "slug": "reverse-integer",
+      "difficulty": "Medium",
       "tags": [
         "Math"
       ],
-      "title": "Reverse Integer",
       "url": "https://leetcode.com/problems/reverse-integer/"
     },
     "slug": "reverse-integer",
     "solutions": {
       "py": {
-        "file": "solution.py",
         "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "3 ms",
+        "runtime_pct": 9.507800000000003,
         "memory": "19.3 MB",
-        "memory_pct": 44.617500000000014,
-        "runtime": "0 ms",
-        "runtime_pct": 100,
-        "solved_at": "2026-10-10",
-        "submitted": "2026-10-10 20:46 UTC"
+        "memory_pct": 32.53429999999999,
+        "solved_at": "2026-12-12",
+        "submitted": "2026-12-12 07:50 UTC"
       }
     },
-    "solved_at": "2026-10-10",
+    "solved_at": "2026-12-12",
     "statement_md": "Given a signed 32-bit integer `x`, return `x`*with its digits reversed*. If reversing `x` causes the value to go outside the signed 32-bit integer range `[-231, 231 - 1]`, then return `0`.\n\n\n\n**Assume the environment does not allow you to store 64-bit integers (signed or unsigned).**\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 123\nOutput: 321\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -123\nOutput: -321\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 120\nOutput: 21\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`",
     "title": "Reverse Integer"
   },
