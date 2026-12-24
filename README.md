@@ -2,11 +2,12 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 35** (Easy: 23, Medium: 8, Hard: 4)
+**Solved: 36** (Easy: 24, Medium: 8, Hard: 4)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
 | 7 | [Reverse Integer](7-reverse-integer/) | Medium | Python3 |
+| 9 | [Palindrome Number](9-palindrome-number/) | Easy | Python3 |
 | 14 | [Longest Common Prefix](14-longest-common-prefix/) | Easy | Python3 |
 | 115 | [Distinct Subsequences](115-distinct-subsequences/) | Hard | Python3 |
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | Python3 |

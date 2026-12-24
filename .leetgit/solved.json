@@ -1068,24 +1068,24 @@
     "frontend_id": "7",
     "lang_display": "Python3",
     "meta": {
-      "frontend_id": "7",
-      "title": "Reverse Integer",
-      "slug": "reverse-integer",
       "difficulty": "Medium",
+      "frontend_id": "7",
+      "slug": "reverse-integer",
       "tags": [
         "Math"
       ],
+      "title": "Reverse Integer",
       "url": "https://leetcode.com/problems/reverse-integer/"
     },
     "slug": "reverse-integer",
     "solutions": {
       "py": {
-        "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "3 ms",
-        "runtime_pct": 9.507800000000003,
+        "lang_display": "Python3",
         "memory": "19.3 MB",
         "memory_pct": 32.53429999999999,
+        "runtime": "3 ms",
+        "runtime_pct": 9.507800000000003,
         "solved_at": "2026-12-12",
         "submitted": "2026-12-12 07:50 UTC"
       }
@@ -1159,5 +1159,37 @@
     "solved_at": "2026-09-08",
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
+  },
+  "9-palindrome-number": {
+    "folder": "9-palindrome-number",
+    "solutions": {
+      "py": {
+        "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "21 ms",
+        "runtime_pct": 14.190799999999971,
+        "memory": "19.2 MB",
+        "memory_pct": 23.857000000000003,
+        "solved_at": "2026-12-24",
+        "submitted": "2026-12-24 16:29 UTC"
+      }
+    },
+    "meta": {
+      "frontend_id": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ],
+      "url": "https://leetcode.com/problems/palindrome-number/"
+    },
+    "statement_md": "Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 121\nOutput: true\nExplanation: 121 reads as 121 from left to right and from right to left.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -121\nOutput: false\nExplanation: From left to right, it reads -121. From right to left, it becomes 121-. Therefore it is not a palindrome.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 10\nOutput: false\nExplanation: Reads 01 from right to left. Therefore it is not a palindrome.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`\n\n\n\n **Follow up:** Could you solve it without converting the integer to a string?",
+    "frontend_id": "9",
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
+    "difficulty": "Easy",
+    "lang_display": "Python3",
+    "solved_at": "2026-12-24"
   }
 }
