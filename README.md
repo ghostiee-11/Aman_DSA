@@ -2,7 +2,7 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 38** (Easy: 26, Medium: 8, Hard: 4)
+**Solved: 39** (Easy: 27, Medium: 8, Hard: 4)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
@@ -12,6 +12,7 @@ Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 | 115 | [Distinct Subsequences](115-distinct-subsequences/) | Hard | Python3 |
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | Python3 |
 | 205 | [Isomorphic Strings](205-isomorphic-strings/) | Easy | Python3 |
+| 242 | [Valid Anagram](242-valid-anagram/) | Easy | Python3 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | Python3 |
 | 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | C++ |
 | 796 | [Rotate String](796-rotate-string/) | Easy | Python3 |

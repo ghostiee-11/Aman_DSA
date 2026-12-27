@@ -1133,25 +1133,25 @@
     "frontend_id": "796",
     "lang_display": "Python3",
     "meta": {
-      "frontend_id": "796",
-      "title": "Rotate String",
-      "slug": "rotate-string",
       "difficulty": "Easy",
+      "frontend_id": "796",
+      "slug": "rotate-string",
       "tags": [
         "String",
         "String Matching"
       ],
+      "title": "Rotate String",
       "url": "https://leetcode.com/problems/rotate-string/"
     },
     "slug": "rotate-string",
     "solutions": {
       "py": {
-        "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "0 ms",
-        "runtime_pct": 100,
+        "lang_display": "Python3",
         "memory": "19.2 MB",
         "memory_pct": 54.9447,
+        "runtime": "0 ms",
+        "runtime_pct": 100,
         "solved_at": "2026-12-27",
         "submitted": "2026-12-27 14:05 UTC"
       }
@@ -1257,5 +1257,39 @@
     "solved_at": "2026-09-08",
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
+  },
+  "242-valid-anagram": {
+    "folder": "242-valid-anagram",
+    "solutions": {
+      "py": {
+        "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "17 ms",
+        "runtime_pct": 28.701499999999996,
+        "memory": "20.1 MB",
+        "memory_pct": 14.767900000000004,
+        "solved_at": "2026-12-27",
+        "submitted": "2026-12-27 14:35 UTC"
+      }
+    },
+    "meta": {
+      "frontend_id": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "url": "https://leetcode.com/problems/valid-anagram/"
+    },
+    "statement_md": "Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"anagram\", t = \"nagaram\"\n\n\n\n**Output:** true\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"rat\", t = \"car\"\n\n\n\n**Output:** false\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, t.length <= 5 * 104`\n - `s` and `t` consist of lowercase English letters.\n\n\n\n\n\n**Follow up:** What if the inputs contain Unicode characters? How would you adapt your solution to such a case?",
+    "frontend_id": "242",
+    "title": "Valid Anagram",
+    "slug": "valid-anagram",
+    "difficulty": "Easy",
+    "lang_display": "Python3",
+    "solved_at": "2026-12-27"
   }
 }
