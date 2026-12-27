@@ -1148,12 +1148,12 @@
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "1 ms",
-        "runtime_pct": 24.846400000000003,
-        "memory": "19 MB",
-        "memory_pct": 95.1167,
+        "runtime": "0 ms",
+        "runtime_pct": 100,
+        "memory": "19.2 MB",
+        "memory_pct": 54.9447,
         "solved_at": "2026-12-27",
-        "submitted": "2026-12-27 14:03 UTC"
+        "submitted": "2026-12-27 14:05 UTC"
       }
     },
     "solved_at": "2026-12-27",

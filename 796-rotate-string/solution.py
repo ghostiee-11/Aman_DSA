@@ -3,13 +3,6 @@ class Solution:
         if len(s) != len(goal):
             return False
 
-        if not s:
-            return True 
+        double: str = s + s
 
-        for shift in range(len(s)) :
-            rotated: str = s[shift:] + s[:shift]
-
-            if rotated == goal:
-                return True
-
-        return False
+        return goal in double
