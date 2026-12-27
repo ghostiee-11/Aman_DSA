@@ -268,6 +268,39 @@
     "statement_md": "Given an integer array `nums`, return*****the **greatest common divisor** of the smallest number and largest number in*`nums`.\n\n\n\nThe **greatest common divisor** of two numbers is the largest positive integer that evenly divides both numbers.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: nums = [2,5,6,9,10]\nOutput: 2\nExplanation:\nThe smallest number in nums is 2.\nThe largest number in nums is 10.\nThe greatest common divisor of 2 and 10 is 2.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: nums = [7,5,6,8,3]\nOutput: 1\nExplanation:\nThe smallest number in nums is 3.\nThe largest number in nums is 8.\nThe greatest common divisor of 3 and 8 is 1.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: nums = [3,3]\nOutput: 3\nExplanation:\nThe smallest number in nums is 3.\nThe largest number in nums is 3.\nThe greatest common divisor of 3 and 3 is 3.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `2 <= nums.length <= 1000`\n - `1 <= nums[i] <= 1000`",
     "title": "Find Greatest Common Divisor of Array"
   },
+  "205-isomorphic-strings": {
+    "difficulty": "Easy",
+    "folder": "205-isomorphic-strings",
+    "frontend_id": "205",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "205",
+      "slug": "isomorphic-strings",
+      "tags": [
+        "Hash Table",
+        "String"
+      ],
+      "title": "Isomorphic Strings",
+      "url": "https://leetcode.com/problems/isomorphic-strings/"
+    },
+    "slug": "isomorphic-strings",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "19.4 MB",
+        "memory_pct": 8.984700000000016,
+        "runtime": "5 ms",
+        "runtime_pct": 57.82099999999999,
+        "solved_at": "2026-12-27",
+        "submitted": "2026-12-27 13:48 UTC"
+      }
+    },
+    "solved_at": "2026-12-27",
+    "statement_md": "Given two strings `s` and `t`, *determine if they are isomorphic*.\n\n\n\nTwo strings `s` and `t` are isomorphic if the characters in `s` can be replaced to get `t`.\n\n\n\nAll occurrences of a character must be replaced with another character while preserving the order of characters. No two characters may map to the same character, but a character may map to itself.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"egg\", t = \"add\"\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n\nThe strings `s` and `t` can be made identical by:\n\n\n - Mapping `'e'` to `'a'`.\n - Mapping `'g'` to `'d'`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"f11\", t = \"b23\"\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n\nThe strings `s` and `t` can not be made identical as `'1'` needs to be mapped to both `'2'` and `'3'`.\n\n\n\n**Example 3:**\n\n\n\n**Input:** s = \"paper\", t = \"title\"\n\n\n\n**Output:** true\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 5 * 104`\n - `t.length == s.length`\n - `s` and `t` consist of any valid ascii character.",
+    "title": "Isomorphic Strings"
+  },
   "2124-check-if-all-as-appears-before-all-bs": {
     "difficulty": "Easy",
     "folder": "2124-check-if-all-as-appears-before-all-bs",
@@ -1192,35 +1225,35 @@
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
   },
-  "205-isomorphic-strings": {
-    "folder": "205-isomorphic-strings",
+  "796-rotate-string": {
+    "folder": "796-rotate-string",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "5 ms",
-        "runtime_pct": 57.82099999999999,
-        "memory": "19.4 MB",
-        "memory_pct": 8.984700000000016,
+        "runtime": "0 ms",
+        "runtime_pct": 100,
+        "memory": "19.2 MB",
+        "memory_pct": 21.590899999999998,
         "solved_at": "2026-12-27",
-        "submitted": "2026-12-27 13:48 UTC"
+        "submitted": "2026-12-27 13:58 UTC"
       }
     },
     "meta": {
-      "frontend_id": "205",
-      "title": "Isomorphic Strings",
-      "slug": "isomorphic-strings",
+      "frontend_id": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
       "difficulty": "Easy",
       "tags": [
-        "Hash Table",
-        "String"
+        "String",
+        "String Matching"
       ],
-      "url": "https://leetcode.com/problems/isomorphic-strings/"
+      "url": "https://leetcode.com/problems/rotate-string/"
     },
-    "statement_md": "Given two strings `s` and `t`, *determine if they are isomorphic*.\n\n\n\nTwo strings `s` and `t` are isomorphic if the characters in `s` can be replaced to get `t`.\n\n\n\nAll occurrences of a character must be replaced with another character while preserving the order of characters. No two characters may map to the same character, but a character may map to itself.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"egg\", t = \"add\"\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n\nThe strings `s` and `t` can be made identical by:\n\n\n - Mapping `'e'` to `'a'`.\n - Mapping `'g'` to `'d'`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"f11\", t = \"b23\"\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n\nThe strings `s` and `t` can not be made identical as `'1'` needs to be mapped to both `'2'` and `'3'`.\n\n\n\n**Example 3:**\n\n\n\n**Input:** s = \"paper\", t = \"title\"\n\n\n\n**Output:** true\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 5 * 104`\n - `t.length == s.length`\n - `s` and `t` consist of any valid ascii character.",
-    "frontend_id": "205",
-    "title": "Isomorphic Strings",
-    "slug": "isomorphic-strings",
+    "statement_md": "Given two strings `s` and `goal`, return `true` *if and only if* `s` *can become* `goal` *after some number of **shifts** on* `s`.\n\n\n\nA **shift** on `s` consists of moving the leftmost character of `s` to the rightmost position.\n\n\n - For example, if `s = \"abcde\"`, then it will be `\"bcdea\"` after one shift.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"abcde\", goal = \"cdeab\"\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n\nRotating `s` to the left by 2 positions moves `\"ab\"` to the end, resulting in `\"cdeab\"`, which is equal to `goal`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"abcde\", goal = \"abced\"\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n\nNo sequence of rotations of `s` can produce `\"abced\"`. The characters appear in a different relative order, so `goal` is not a rotation of `s`.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, goal.length <= 100`\n - `s` and `goal` consist of lowercase English letters.",
+    "frontend_id": "796",
+    "title": "Rotate String",
+    "slug": "rotate-string",
     "difficulty": "Easy",
     "lang_display": "Python3",
     "solved_at": "2026-12-27"
