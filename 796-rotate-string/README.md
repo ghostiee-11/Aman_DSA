@@ -71,9 +71,9 @@ No sequence of rotations of `s` can produce `"abced"`. The characters appear in 
 
 ### Python3
 
-- **Runtime:** 0 ms (beats 100.00%)
-- **Memory:** 19.2 MB (beats 21.59%)
-- **Submitted:** 2026-12-27 13:58 UTC
+- **Runtime:** 1 ms (beats 24.85%)
+- **Memory:** 19 MB (beats 95.12%)
+- **Submitted:** 2026-12-27 14:03 UTC
 
 See [solution.py](solution.py).
 

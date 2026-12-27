@@ -1127,6 +1127,39 @@
     "statement_md": "Given a signed 32-bit integer `x`, return `x`*with its digits reversed*. If reversing `x` causes the value to go outside the signed 32-bit integer range `[-231, 231 - 1]`, then return `0`.\n\n\n\n**Assume the environment does not allow you to store 64-bit integers (signed or unsigned).**\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: x = 123\nOutput: 321\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: x = -123\nOutput: -321\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: x = 120\nOutput: 21\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `-231 <= x <= 231 - 1`",
     "title": "Reverse Integer"
   },
+  "796-rotate-string": {
+    "difficulty": "Easy",
+    "folder": "796-rotate-string",
+    "frontend_id": "796",
+    "lang_display": "Python3",
+    "meta": {
+      "frontend_id": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "difficulty": "Easy",
+      "tags": [
+        "String",
+        "String Matching"
+      ],
+      "url": "https://leetcode.com/problems/rotate-string/"
+    },
+    "slug": "rotate-string",
+    "solutions": {
+      "py": {
+        "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "1 ms",
+        "runtime_pct": 24.846400000000003,
+        "memory": "19 MB",
+        "memory_pct": 95.1167,
+        "solved_at": "2026-12-27",
+        "submitted": "2026-12-27 14:03 UTC"
+      }
+    },
+    "solved_at": "2026-12-27",
+    "statement_md": "Given two strings `s` and `goal`, return `true` *if and only if* `s` *can become* `goal` *after some number of **shifts** on* `s`.\n\n\n\nA **shift** on `s` consists of moving the leftmost character of `s` to the rightmost position.\n\n\n - For example, if `s = \"abcde\"`, then it will be `\"bcdea\"` after one shift.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"abcde\", goal = \"cdeab\"\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n\nRotating `s` to the left by 2 positions moves `\"ab\"` to the end, resulting in `\"cdeab\"`, which is equal to `goal`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"abcde\", goal = \"abced\"\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n\nNo sequence of rotations of `s` can produce `\"abced\"`. The characters appear in a different relative order, so `goal` is not a rotation of `s`.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, goal.length <= 100`\n - `s` and `goal` consist of lowercase English letters.",
+    "title": "Rotate String"
+  },
   "835-image-overlap": {
     "difficulty": "Medium",
     "folder": "835-image-overlap",
@@ -1224,38 +1257,5 @@
     "solved_at": "2026-09-08",
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
-  },
-  "796-rotate-string": {
-    "folder": "796-rotate-string",
-    "solutions": {
-      "py": {
-        "lang_display": "Python3",
-        "file": "solution.py",
-        "runtime": "0 ms",
-        "runtime_pct": 100,
-        "memory": "19.2 MB",
-        "memory_pct": 21.590899999999998,
-        "solved_at": "2026-12-27",
-        "submitted": "2026-12-27 13:58 UTC"
-      }
-    },
-    "meta": {
-      "frontend_id": "796",
-      "title": "Rotate String",
-      "slug": "rotate-string",
-      "difficulty": "Easy",
-      "tags": [
-        "String",
-        "String Matching"
-      ],
-      "url": "https://leetcode.com/problems/rotate-string/"
-    },
-    "statement_md": "Given two strings `s` and `goal`, return `true` *if and only if* `s` *can become* `goal` *after some number of **shifts** on* `s`.\n\n\n\nA **shift** on `s` consists of moving the leftmost character of `s` to the rightmost position.\n\n\n - For example, if `s = \"abcde\"`, then it will be `\"bcdea\"` after one shift.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"abcde\", goal = \"cdeab\"\n\n\n\n**Output:** true\n\n\n\n**Explanation:**\n\n\n\nRotating `s` to the left by 2 positions moves `\"ab\"` to the end, resulting in `\"cdeab\"`, which is equal to `goal`.\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"abcde\", goal = \"abced\"\n\n\n\n**Output:** false\n\n\n\n**Explanation:**\n\n\n\nNo sequence of rotations of `s` can produce `\"abced\"`. The characters appear in a different relative order, so `goal` is not a rotation of `s`.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, goal.length <= 100`\n - `s` and `goal` consist of lowercase English letters.",
-    "frontend_id": "796",
-    "title": "Rotate String",
-    "slug": "rotate-string",
-    "difficulty": "Easy",
-    "lang_display": "Python3",
-    "solved_at": "2026-12-27"
   }
 }
