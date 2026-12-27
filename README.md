@@ -2,7 +2,7 @@
 
 Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 
-**Solved: 36** (Easy: 24, Medium: 8, Hard: 4)
+**Solved: 37** (Easy: 25, Medium: 8, Hard: 4)
 
 | # | Title | Difficulty | Language |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Auto-synced by [LeetGit](https://github.com/ghostiee-11/leetgit).
 | 14 | [Longest Common Prefix](14-longest-common-prefix/) | Easy | Python3 |
 | 115 | [Distinct Subsequences](115-distinct-subsequences/) | Hard | Python3 |
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | Python3 |
+| 205 | [Isomorphic Strings](205-isomorphic-strings/) | Easy | Python3 |
 | 509 | [Fibonacci Number](509-fibonacci-number/) | Easy | Python3 |
 | 628 | [Maximum Product of Three Numbers](628-maximum-product-of-three-numbers/) | Easy | C++ |
 | 835 | [Image Overlap](835-image-overlap/) | Medium | Python3 |
