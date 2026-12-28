@@ -401,6 +401,40 @@
     "statement_md": "Given the `root` of a binary tree, return *the number of nodes where the value of the node is equal to the **average** of the values in its **subtree***.\n\n\n\n**Note:**\n\n\n - The **average** of `n` elements is the **sum** of the `n` elements divided by `n` and **rounded down** to the nearest integer.\n - A **subtree** of `root` is a tree consisting of `root` and all of its descendants.\n\n\n\n\n\n**Example 1:**\n\n ![](https://assets.leetcode.com/uploads/2022/03/15/image-20220315203925-1.png)\n\n```\nInput: root = [4,8,5,0,1,null,6]\nOutput: 5\nExplanation:\nFor the node with value 4: The average of its subtree is (4 + 8 + 5 + 0 + 1 + 6) / 6 = 24 / 6 = 4.\nFor the node with value 5: The average of its subtree is (5 + 6) / 2 = 11 / 2 = 5.\nFor the node with value 0: The average of its subtree is 0 / 1 = 0.\nFor the node with value 1: The average of its subtree is 1 / 1 = 1.\nFor the node with value 6: The average of its subtree is 6 / 1 = 6.\n```\n\n\n\n**Example 2:**\n\n ![](https://assets.leetcode.com/uploads/2022/03/26/image-20220326133920-1.png)\n\n```\nInput: root = [1]\nOutput: 1\nExplanation: For the node with value 1: The average of its subtree is 1 / 1 = 1.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - The number of nodes in the tree is in the range `[1, 1000]`.\n - `0 <= Node.val <= 1000`",
     "title": "Count Nodes Equal to Average of Subtree"
   },
+  "242-valid-anagram": {
+    "difficulty": "Easy",
+    "folder": "242-valid-anagram",
+    "frontend_id": "242",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Easy",
+      "frontend_id": "242",
+      "slug": "valid-anagram",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting"
+      ],
+      "title": "Valid Anagram",
+      "url": "https://leetcode.com/problems/valid-anagram/"
+    },
+    "slug": "valid-anagram",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "20.1 MB",
+        "memory_pct": 14.767900000000004,
+        "runtime": "17 ms",
+        "runtime_pct": 28.701499999999996,
+        "solved_at": "2026-12-27",
+        "submitted": "2026-12-27 14:35 UTC"
+      }
+    },
+    "solved_at": "2026-12-27",
+    "statement_md": "Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"anagram\", t = \"nagaram\"\n\n\n\n**Output:** true\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"rat\", t = \"car\"\n\n\n\n**Output:** false\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, t.length <= 5 * 104`\n - `s` and `t` consist of lowercase English letters.\n\n\n\n\n\n**Follow up:** What if the inputs contain Unicode characters? How would you adapt your solution to such a case?",
+    "title": "Valid Anagram"
+  },
   "2520-count-the-digits-that-divide-a-number": {
     "difficulty": "Easy",
     "folder": "2520-count-the-digits-that-divide-a-number",
@@ -1258,38 +1292,41 @@
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
   },
-  "242-valid-anagram": {
-    "folder": "242-valid-anagram",
+  "451-sort-characters-by-frequency": {
+    "folder": "451-sort-characters-by-frequency",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "17 ms",
-        "runtime_pct": 28.701499999999996,
-        "memory": "20.1 MB",
-        "memory_pct": 14.767900000000004,
-        "solved_at": "2026-12-27",
-        "submitted": "2026-12-27 14:35 UTC"
+        "runtime": "51 ms",
+        "runtime_pct": 5.172999999999992,
+        "memory": "41.1 MB",
+        "memory_pct": 5.13730000000003,
+        "solved_at": "2026-12-28",
+        "submitted": "2026-12-28 12:49 UTC"
       }
     },
     "meta": {
-      "frontend_id": "242",
-      "title": "Valid Anagram",
-      "slug": "valid-anagram",
-      "difficulty": "Easy",
+      "frontend_id": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "difficulty": "Medium",
       "tags": [
         "Hash Table",
         "String",
-        "Sorting"
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting"
       ],
-      "url": "https://leetcode.com/problems/valid-anagram/"
+      "url": "https://leetcode.com/problems/sort-characters-by-frequency/"
     },
-    "statement_md": "Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** s = \"anagram\", t = \"nagaram\"\n\n\n\n**Output:** true\n\n\n\n**Example 2:**\n\n\n\n**Input:** s = \"rat\", t = \"car\"\n\n\n\n**Output:** false\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length, t.length <= 5 * 104`\n - `s` and `t` consist of lowercase English letters.\n\n\n\n\n\n**Follow up:** What if the inputs contain Unicode characters? How would you adapt your solution to such a case?",
-    "frontend_id": "242",
-    "title": "Valid Anagram",
-    "slug": "valid-anagram",
-    "difficulty": "Easy",
+    "statement_md": "Given a string `s`, sort it in **decreasing order** based on the **frequency** of the characters. The **frequency** of a character is the number of times it appears in the string.\n\n\n\nReturn *the sorted string*. If there are multiple answers, return *any of them*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"tree\"\nOutput: \"eert\"\nExplanation: 'e' appears twice while 'r' and 't' both appear once.\nSo 'e' must appear before both 'r' and 't'. Therefore \"eetr\" is also a valid answer.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"cccaaa\"\nOutput: \"aaaccc\"\nExplanation: Both 'c' and 'a' appear three times, so both \"cccaaa\" and \"aaaccc\" are valid answers.\nNote that \"cacaca\" is incorrect, as the same characters must be together.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"Aabb\"\nOutput: \"bbAa\"\nExplanation: \"bbaA\" is also a valid answer, but \"Aabb\" is incorrect.\nNote that 'A' and 'a' are treated as two different characters.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 5 * 105`\n - `s` consists of uppercase and lowercase English letters and digits.",
+    "frontend_id": "451",
+    "title": "Sort Characters By Frequency",
+    "slug": "sort-characters-by-frequency",
+    "difficulty": "Medium",
     "lang_display": "Python3",
-    "solved_at": "2026-12-27"
+    "solved_at": "2026-12-28"
   }
 }
