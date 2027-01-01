@@ -58,9 +58,9 @@ Output: 1
 
 ### Python3
 
-- **Runtime:** 50 ms (beats 18.49%)
-- **Memory:** 19.5 MB (beats 5.27%)
-- **Submitted:** 2027-01-01 18:10 UTC
+- **Runtime:** 46 ms (beats 54.81%)
+- **Memory:** 19.1 MB (beats 19.76%)
+- **Submitted:** 2027-01-01 18:15 UTC
 
 See [solution.py](solution.py).
 

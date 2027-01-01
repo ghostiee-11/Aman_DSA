@@ -467,6 +467,39 @@
     "statement_md": "Given an integer `num`, return *the number of digits in `num` that divide*`num`.\n\n\n\nAn integer `val` divides `nums` if `nums % val == 0`.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: num = 7\nOutput: 1\nExplanation: 7 divides itself, hence the answer is 1.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: num = 121\nOutput: 2\nExplanation: 121 is divisible by 1, but not 2. Since 1 occurs twice as a digit, we return 2.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: num = 1248\nOutput: 4\nExplanation: 1248 is divisible by all of its digits, hence the answer is 4.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= num <= 109`\n - `num` does not contain `0` as one of its digits.",
     "title": "Count the Digits That Divide a Number"
   },
+  "278-first-bad-version": {
+    "difficulty": "Easy",
+    "folder": "278-first-bad-version",
+    "frontend_id": "278",
+    "lang_display": "Python3",
+    "meta": {
+      "frontend_id": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "difficulty": "Easy",
+      "tags": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "url": "https://leetcode.com/problems/first-bad-version/"
+    },
+    "slug": "first-bad-version",
+    "solutions": {
+      "py": {
+        "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "46 ms",
+        "runtime_pct": 54.80760000000001,
+        "memory": "19.1 MB",
+        "memory_pct": 19.762699999999988,
+        "solved_at": "2027-01-01",
+        "submitted": "2027-01-01 18:15 UTC"
+      }
+    },
+    "solved_at": "2027-01-01",
+    "statement_md": "You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. Since each version is developed based on the previous version, all the versions after a bad version are also bad.\n\n\n\nSuppose you have `n` versions `[1, 2, ..., n]` and you want to find out the first bad one, which causes all the following ones to be bad.\n\n\n\nYou are given an API `bool isBadVersion(version)` which returns whether `version` is bad. Implement a function to find the first bad version. You should minimize the number of calls to the API.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: n = 5, bad = 4\nOutput: 4\nExplanation:\ncall isBadVersion(3) -> false\ncall isBadVersion(5) -> true\ncall isBadVersion(4) -> true\nThen 4 is the first bad version.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: n = 1, bad = 1\nOutput: 1\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= bad <= n <= 231 - 1`",
+    "title": "First Bad Version"
+  },
   "3005-count-elements-with-maximum-frequency": {
     "difficulty": "Easy",
     "folder": "3005-count-elements-with-maximum-frequency",
@@ -1328,38 +1361,5 @@
     "solved_at": "2026-09-08",
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
-  },
-  "278-first-bad-version": {
-    "folder": "278-first-bad-version",
-    "solutions": {
-      "py": {
-        "lang_display": "Python3",
-        "file": "solution.py",
-        "runtime": "50 ms",
-        "runtime_pct": 18.49120000000001,
-        "memory": "19.5 MB",
-        "memory_pct": 5.267699999999989,
-        "solved_at": "2027-01-01",
-        "submitted": "2027-01-01 18:10 UTC"
-      }
-    },
-    "meta": {
-      "frontend_id": "278",
-      "title": "First Bad Version",
-      "slug": "first-bad-version",
-      "difficulty": "Easy",
-      "tags": [
-        "Binary Search",
-        "Interactive"
-      ],
-      "url": "https://leetcode.com/problems/first-bad-version/"
-    },
-    "statement_md": "You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. Since each version is developed based on the previous version, all the versions after a bad version are also bad.\n\n\n\nSuppose you have `n` versions `[1, 2, ..., n]` and you want to find out the first bad one, which causes all the following ones to be bad.\n\n\n\nYou are given an API `bool isBadVersion(version)` which returns whether `version` is bad. Implement a function to find the first bad version. You should minimize the number of calls to the API.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: n = 5, bad = 4\nOutput: 4\nExplanation:\ncall isBadVersion(3) -> false\ncall isBadVersion(5) -> true\ncall isBadVersion(4) -> true\nThen 4 is the first bad version.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: n = 1, bad = 1\nOutput: 1\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= bad <= n <= 231 - 1`",
-    "frontend_id": "278",
-    "title": "First Bad Version",
-    "slug": "first-bad-version",
-    "difficulty": "Easy",
-    "lang_display": "Python3",
-    "solved_at": "2027-01-01"
   }
 }
