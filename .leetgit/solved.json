@@ -1060,6 +1060,43 @@
     "statement_md": "You are given an integer array `nums`.\n\n\n\nAn element in `nums` is called **dominant** if it is **greater than or equal to** the average of its immediate neighbors.\n\n\n\nThe immediate neighbors of `nums[i]` are `nums[i - 1]` and `nums[i + 1]`, when those indices exist.\n\n\n\nA single element with no neighbors is considered **dominant**.\n\n\n\nReturn the number of **dominant** elements in `nums`.\n\n\n\n\n\n**Example 1:**\n\n\n\n**Input:** nums = [1,10,2]\n\n\n\n**Output:** 1\n\n\n\n**Explanation:**\n\n\n - For `nums[0] = 1`, its only neighbor is 10. Since `1 < 10`, it is not dominant.\n - For `nums[1] = 10`, its neighbors are 1 and 2. Their average is `(1 + 2) / 2 = 1.5`. Since `10 > 1.5`, it is dominant.\n - For `nums[2] = 2`, its only neighbor is 10. Since `2 < 10`, it is not dominant.\n\n\n\nTherefore, the answer is 1.\n\n\n\n**Example 2:**\n\n\n\n**Input:** nums = [6,4,2]\n\n\n\n**Output:** 2\n\n\n\n**Explanation:**\n\n\n - For `nums[0] = 6`, its only neighbor is 4. Since `6 > 4`, it is dominant.\n - For `nums[1] = 4`, its neighbors are 6 and 2. Their average is `(6 + 2) / 2 = 4`. Since `4 = 4`, it is dominant.\n - For `nums[2] = 2`, its only neighbor is 4. Since `2 < 4`, it is not dominant.\n\n\n\nTherefore, the answer is 2.\n\n\n\n**Example 3:**\n\n\n\n**Input:** nums = [7]\n\n\n\n**Output:** 1\n\n\n\n**Explanation:**\n\n\n - For `nums[0] = 7`, it has no neighbors, so it is dominant.\n\n\n\nTherefore, the answer is 1.\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= nums.length <= 100`\n - `1 <= nums[i] <= 100`",
     "title": "Count Dominant Elements"
   },
+  "451-sort-characters-by-frequency": {
+    "difficulty": "Medium",
+    "folder": "451-sort-characters-by-frequency",
+    "frontend_id": "451",
+    "lang_display": "Python3",
+    "meta": {
+      "difficulty": "Medium",
+      "frontend_id": "451",
+      "slug": "sort-characters-by-frequency",
+      "tags": [
+        "Hash Table",
+        "String",
+        "Sorting",
+        "Heap (Priority Queue)",
+        "Bucket Sort",
+        "Counting"
+      ],
+      "title": "Sort Characters By Frequency",
+      "url": "https://leetcode.com/problems/sort-characters-by-frequency/"
+    },
+    "slug": "sort-characters-by-frequency",
+    "solutions": {
+      "py": {
+        "file": "solution.py",
+        "lang_display": "Python3",
+        "memory": "41.1 MB",
+        "memory_pct": 5.13730000000003,
+        "runtime": "51 ms",
+        "runtime_pct": 5.172999999999992,
+        "solved_at": "2026-12-28",
+        "submitted": "2026-12-28 12:49 UTC"
+      }
+    },
+    "solved_at": "2026-12-28",
+    "statement_md": "Given a string `s`, sort it in **decreasing order** based on the **frequency** of the characters. The **frequency** of a character is the number of times it appears in the string.\n\n\n\nReturn *the sorted string*. If there are multiple answers, return *any of them*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"tree\"\nOutput: \"eert\"\nExplanation: 'e' appears twice while 'r' and 't' both appear once.\nSo 'e' must appear before both 'r' and 't'. Therefore \"eetr\" is also a valid answer.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"cccaaa\"\nOutput: \"aaaccc\"\nExplanation: Both 'c' and 'a' appear three times, so both \"cccaaa\" and \"aaaccc\" are valid answers.\nNote that \"cacaca\" is incorrect, as the same characters must be together.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"Aabb\"\nOutput: \"bbAa\"\nExplanation: \"bbaA\" is also a valid answer, but \"Aabb\" is incorrect.\nNote that 'A' and 'a' are treated as two different characters.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 5 * 105`\n - `s` consists of uppercase and lowercase English letters and digits.",
+    "title": "Sort Characters By Frequency"
+  },
   "509-fibonacci-number": {
     "difficulty": "Easy",
     "folder": "509-fibonacci-number",
@@ -1292,41 +1329,37 @@
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
   },
-  "451-sort-characters-by-frequency": {
-    "folder": "451-sort-characters-by-frequency",
+  "278-first-bad-version": {
+    "folder": "278-first-bad-version",
     "solutions": {
       "py": {
         "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "51 ms",
-        "runtime_pct": 5.172999999999992,
-        "memory": "41.1 MB",
-        "memory_pct": 5.13730000000003,
-        "solved_at": "2026-12-28",
-        "submitted": "2026-12-28 12:49 UTC"
+        "runtime": "50 ms",
+        "runtime_pct": 18.49120000000001,
+        "memory": "19.5 MB",
+        "memory_pct": 5.267699999999989,
+        "solved_at": "2027-01-01",
+        "submitted": "2027-01-01 18:10 UTC"
       }
     },
     "meta": {
-      "frontend_id": "451",
-      "title": "Sort Characters By Frequency",
-      "slug": "sort-characters-by-frequency",
-      "difficulty": "Medium",
+      "frontend_id": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "difficulty": "Easy",
       "tags": [
-        "Hash Table",
-        "String",
-        "Sorting",
-        "Heap (Priority Queue)",
-        "Bucket Sort",
-        "Counting"
+        "Binary Search",
+        "Interactive"
       ],
-      "url": "https://leetcode.com/problems/sort-characters-by-frequency/"
+      "url": "https://leetcode.com/problems/first-bad-version/"
     },
-    "statement_md": "Given a string `s`, sort it in **decreasing order** based on the **frequency** of the characters. The **frequency** of a character is the number of times it appears in the string.\n\n\n\nReturn *the sorted string*. If there are multiple answers, return *any of them*.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"tree\"\nOutput: \"eert\"\nExplanation: 'e' appears twice while 'r' and 't' both appear once.\nSo 'e' must appear before both 'r' and 't'. Therefore \"eetr\" is also a valid answer.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"cccaaa\"\nOutput: \"aaaccc\"\nExplanation: Both 'c' and 'a' appear three times, so both \"cccaaa\" and \"aaaccc\" are valid answers.\nNote that \"cacaca\" is incorrect, as the same characters must be together.\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"Aabb\"\nOutput: \"bbAa\"\nExplanation: \"bbaA\" is also a valid answer, but \"Aabb\" is incorrect.\nNote that 'A' and 'a' are treated as two different characters.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 5 * 105`\n - `s` consists of uppercase and lowercase English letters and digits.",
-    "frontend_id": "451",
-    "title": "Sort Characters By Frequency",
-    "slug": "sort-characters-by-frequency",
-    "difficulty": "Medium",
+    "statement_md": "You are a product manager and currently leading a team to develop a new product. Unfortunately, the latest version of your product fails the quality check. Since each version is developed based on the previous version, all the versions after a bad version are also bad.\n\n\n\nSuppose you have `n` versions `[1, 2, ..., n]` and you want to find out the first bad one, which causes all the following ones to be bad.\n\n\n\nYou are given an API `bool isBadVersion(version)` which returns whether `version` is bad. Implement a function to find the first bad version. You should minimize the number of calls to the API.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: n = 5, bad = 4\nOutput: 4\nExplanation:\ncall isBadVersion(3) -> false\ncall isBadVersion(5) -> true\ncall isBadVersion(4) -> true\nThen 4 is the first bad version.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: n = 1, bad = 1\nOutput: 1\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= bad <= n <= 231 - 1`",
+    "frontend_id": "278",
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
+    "difficulty": "Easy",
     "lang_display": "Python3",
-    "solved_at": "2026-12-28"
+    "solved_at": "2027-01-01"
   }
 }
