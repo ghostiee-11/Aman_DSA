@@ -473,25 +473,25 @@
     "frontend_id": "278",
     "lang_display": "Python3",
     "meta": {
-      "frontend_id": "278",
-      "title": "First Bad Version",
-      "slug": "first-bad-version",
       "difficulty": "Easy",
+      "frontend_id": "278",
+      "slug": "first-bad-version",
       "tags": [
         "Binary Search",
         "Interactive"
       ],
+      "title": "First Bad Version",
       "url": "https://leetcode.com/problems/first-bad-version/"
     },
     "slug": "first-bad-version",
     "solutions": {
       "py": {
-        "lang_display": "Python3",
         "file": "solution.py",
-        "runtime": "46 ms",
-        "runtime_pct": 54.80760000000001,
+        "lang_display": "Python3",
         "memory": "19.1 MB",
         "memory_pct": 19.762699999999988,
+        "runtime": "46 ms",
+        "runtime_pct": 54.80760000000001,
         "solved_at": "2027-01-01",
         "submitted": "2027-01-01 18:15 UTC"
       }
@@ -1361,5 +1361,38 @@
     "solved_at": "2026-09-08",
     "statement_md": "Given a string s, return *the number of **distinct non-empty subsequences** of* `s`. Since the answer may be very large, return it **modulo** `109 + 7`.\n\n A **subsequence** of a string is a new string that is formed from the original string by deleting some (can be none) of the characters without disturbing the relative positions of the remaining characters. (i.e., `\"ace\"` is a subsequence of `\"abcde\"` while `\"aec\"` is not.\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"abc\"\nOutput: 7\nExplanation: The 7 distinct subsequences are \"a\", \"b\", \"c\", \"ab\", \"ac\", \"bc\", and \"abc\".\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"aba\"\nOutput: 6\nExplanation: The 6 distinct subsequences are \"a\", \"b\", \"ab\", \"aa\", \"ba\", and \"aba\".\n```\n\n\n\n**Example 3:**\n\n\n\n```\nInput: s = \"aaa\"\nOutput: 3\nExplanation: The 3 distinct subsequences are \"a\", \"aa\" and \"aaa\".\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 2000`\n - `s` consists of lowercase English letters.",
     "title": "Distinct Subsequences II"
+  },
+  "1796-second-largest-digit-in-a-string": {
+    "folder": "1796-second-largest-digit-in-a-string",
+    "solutions": {
+      "py": {
+        "lang_display": "Python3",
+        "file": "solution.py",
+        "runtime": "2 ms",
+        "runtime_pct": 85.9529,
+        "memory": "19.6 MB",
+        "memory_pct": 17.160199999999975,
+        "solved_at": "2027-01-02",
+        "submitted": "2027-01-02 13:26 UTC"
+      }
+    },
+    "meta": {
+      "frontend_id": "1796",
+      "title": "Second Largest Digit in a String",
+      "slug": "second-largest-digit-in-a-string",
+      "difficulty": "Easy",
+      "tags": [
+        "Hash Table",
+        "String"
+      ],
+      "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/"
+    },
+    "statement_md": "Given an alphanumeric string `s`, return *the **second largest** numerical digit that appears in*`s`*, or*`-1`*if it does not exist*.\n\n\n\nAn **alphanumeric******string is a string consisting of lowercase English letters and digits.\n\n\n\n\n\n**Example 1:**\n\n\n\n```\nInput: s = \"dfa12321afd\"\nOutput: 2\nExplanation: The digits that appear in s are [1, 2, 3]. The second largest digit is 2.\n```\n\n\n\n**Example 2:**\n\n\n\n```\nInput: s = \"abc1111\"\nOutput: -1\nExplanation: The digits that appear in s are [1]. There is no second largest digit.\n```\n\n\n\n\n\n**Constraints:**\n\n\n - `1 <= s.length <= 500`\n - `s` consists of only lowercase English letters and digits.",
+    "frontend_id": "1796",
+    "title": "Second Largest Digit in a String",
+    "slug": "second-largest-digit-in-a-string",
+    "difficulty": "Easy",
+    "lang_display": "Python3",
+    "solved_at": "2027-01-02"
   }
 }
